@@ -149,7 +149,7 @@ export function SetupScreen({ issues }: { issues: ConfigIssue[] }) {
     <div className="min-h-dvh px-4 py-10 sm:py-16">
       <div className="mx-auto max-w-2xl">
         <Logo className="[&>span:last-child]:inline" />
-        <h1 className="mt-8 text-3xl font-semibold tracking-tight text-slate-900">Let's connect your Supabase project</h1>
+        <h1 className="mt-8 text-3xl font-semibold tracking-tight text-slate-900">HabitFlow - Updated Version 2</h1>
         <p className="mt-2 text-slate-600">
           HabitFlow stores your data in <strong>your own</strong> free Supabase project. Fill in the form below and HabitFlow will check your values, set up the database and save them for you.
         </p>
